@@ -7,24 +7,24 @@ email: donatus@friaochantagnamurare.se
 seal: $images/Donatus_sigill_frilagt.png
 meetingInfo: "Möten startar 11.30. "
 schedule:
-  - date: 2026-01-24
+  - date: 2027-01-16
     work: Gradgivning 1°
-  - date: 2026-02-21
+  - date: 2027-02-20
     work: Gradgivning 2°, Årsmöte
-  - date: 2026-03-14
+  - date: 2027-03-20
     work: Gradgivning 3°
-  - date: 2026-04-18
-    work: Gradgivning 3°
-  - date: 2026-05-16
-    work: Gradgivning 3°
-  - date: 2026-09-12
-    work: Gradgivning 3°
-  - date: 2026-10-17
+  - date: 2027-04-17
     work: Gradgivning 1°
-  - date: 2026-11-14
+  - date: 2027-05-22
+    work: Gradgivning 2°
+  - date: 2027-09-18
+    work: Gradgivning 3°
+  - date: 2027-10-16
+    work: Gradgivning 1°
+  - date: 2027-11-20
     work: Gradgivning 2°, Valmöte
-  - date: 2026-12-05
-    work: Installation (3°)
+  - date: 2026-12-11
+    work: Installation (3°) (Möjligen 18/12)
 ---
 # F.&A.M Logen Donatus nr 174
 
