@@ -24,7 +24,7 @@ schedule:
   - date: 2027-11-20
     work: Gradgivning 2°, Valmöte
   - date: 2026-12-11
-    work: Installation (3°) (Möjligen 18/12)
+    work: Installation (3°)
 ---
 # F.&A.M Logen Donatus nr 174
 
